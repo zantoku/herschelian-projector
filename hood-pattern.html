@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Screen hood pattern — eclipse projector</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, Helvetica, Arial, sans-serif; background: #f0f0f0; color: #111; }
+  .page { width: 190mm; height: 277mm; background: #fff; margin: 5mm auto; padding: 0; position: relative; }
+  h1 { font-size: 5mm; padding: 2mm 0 1mm 0; }
+  p.note { font-size: 3.2mm; color: #444; max-width: 185mm; padding-bottom: 1mm; }
+  svg { display: block; }
+  .cut { fill: none; stroke: #000; stroke-width: 0.4; }
+  .fold { fill: none; stroke: #000; stroke-width: 0.3; stroke-dasharray: 4 2; }
+  .mark { fill: none; stroke: #888; stroke-width: 0.25; stroke-dasharray: 1.5 1.5; }
+  .lbl { font-size: 3.5px; fill: #333; }
+  .dim { font-size: 3px; fill: #777; }
+  @media print {
+    @page { size: A4 portrait; margin: 10mm; }
+    body { background: #fff; }
+    .page { margin: 0; page-break-after: always; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 : WALL A x2 (top & bottom walls) ============ -->
+<div class="page">
+  <h1>Screen hood — Wall A (cut 2: top &amp; bottom)</h1>
+  <p class="note">Print at 100% / &ldquo;actual size&rdquo; — verify with the 100&nbsp;mm bar below.
+  Solid = cut, dashed = fold. Cardstock 200&ndash;300 g/m²; blacken the inside faces (marker or black stock).
+  The 10&nbsp;mm flaps on the slanted edges fold <b>inward</b> and glue to the inside of the Wall B edges.</p>
+
+  <svg width="190mm" height="115mm" viewBox="0 0 190 115">
+    <path class="cut" d="M 11,101.2 L 179,101.2 L 179,89.2 L 177.97,83.29 L 187.83,81.58 L 175.79,12.2 L 165.93,13.91 L 164.9,8 L 25.1,8 L 24.07,13.91 L 14.21,12.2 L 2.17,81.58 L 12.03,83.29 L 11,89.2 Z"/>
+    <line class="fold" x1="11" y1="89.2" x2="179" y2="89.2"/>
+    <line class="fold" x1="177.97" y1="83.29" x2="165.93" y2="13.91"/>
+    <line class="fold" x1="12.03" y1="83.29" x2="24.07" y2="13.91"/>
+    <text class="lbl" x="88" y="50">WALL A</text>
+    <text class="dim" x="80" y="6">139.8 mm</text>
+    <text class="dim" x="88" y="99">168 mm</text>
+    <text class="dim" x="181" y="95.5">12 mm flange</text>
+    <text class="dim" x="2" y="50" transform="rotate(-90 5 50)">81.2 mm</text>
+  </svg>
+
+  <svg width="190mm" height="115mm" viewBox="0 0 190 115">
+    <path class="cut" d="M 11,101.2 L 179,101.2 L 179,89.2 L 177.97,83.29 L 187.83,81.58 L 175.79,12.2 L 165.93,13.91 L 164.9,8 L 25.1,8 L 24.07,13.91 L 14.21,12.2 L 2.17,81.58 L 12.03,83.29 L 11,89.2 Z"/>
+    <line class="fold" x1="11" y1="89.2" x2="179" y2="89.2"/>
+    <line class="fold" x1="177.97" y1="83.29" x2="165.93" y2="13.91"/>
+    <line class="fold" x1="12.03" y1="83.29" x2="24.07" y2="13.91"/>
+    <text class="lbl" x="88" y="50">WALL A</text>
+  </svg>
+
+  <svg width="190mm" height="20mm" viewBox="0 0 190 20">
+    <line class="cut" x1="45" y1="10" x2="145" y2="10"/>
+    <line class="cut" x1="45" y1="6" x2="45" y2="14"/>
+    <line class="cut" x1="145" y1="6" x2="145" y2="14"/>
+    <text class="dim" x="82" y="5">100 mm check</text>
+  </svg>
+</div>
+
+<!-- ============ PAGE 2 : WALL B x2 (side walls) ============ -->
+<div class="page">
+  <h1>Screen hood — Wall B (cut 2: left &amp; right)</h1>
+  <p class="note">Same fold rule: flange folds outward ~100&deg;, walls lean 10&deg; inward when assembled.</p>
+
+  <svg width="190mm" height="115mm" viewBox="0 0 190 115">
+    <polygon class="cut" points="16,101.2 174,101.2 174,89.2 159.9,8 30.1,8 16,89.2"/>
+    <line class="fold" x1="16" y1="89.2" x2="174" y2="89.2"/>
+    <text class="lbl" x="86" y="50">WALL B</text>
+    <text class="dim" x="78" y="6">129.8 mm</text>
+    <text class="dim" x="86" y="99">158 mm</text>
+    <text class="dim" x="176" y="95.5">12 mm flange</text>
+    <text class="dim" x="7" y="50" transform="rotate(-90 10 50)">81.2 mm</text>
+  </svg>
+
+  <svg width="190mm" height="115mm" viewBox="0 0 190 115">
+    <polygon class="cut" points="16,101.2 174,101.2 174,89.2 159.9,8 30.1,8 16,89.2"/>
+    <line class="fold" x1="16" y1="89.2" x2="174" y2="89.2"/>
+    <text class="lbl" x="86" y="50">WALL B</text>
+  </svg>
+
+  <svg width="190mm" height="20mm" viewBox="0 0 190 20">
+    <line class="cut" x1="45" y1="10" x2="145" y2="10"/>
+    <line class="cut" x1="45" y1="6" x2="45" y2="14"/>
+    <line class="cut" x1="145" y1="6" x2="145" y2="14"/>
+    <text class="dim" x="82" y="5">100 mm check</text>
+  </svg>
+</div>
+
+<!-- ============ PAGE 3 : BACK PANEL ============ -->
+<div class="page">
+  <h1>Back panel (cut 1) — closes the frame window against sun bleed-through</h1>
+  <p class="note">Opaque stock (black card, or cardstock + aluminium foil laminated). Notches slip over the
+  two rail bosses; the light-colored side faces the sun to stay cool. Clamped by the same binder clips:
+  stack = hood flange + card + frame + this panel.</p>
+
+  <svg width="190mm" height="180mm" viewBox="0 0 190 180">
+    <path class="cut" d="M 11,8 L 179,8 L 179,166 L 134,166 L 134,149 L 116,149 L 116,166 L 74,166 L 74,149 L 56,149 L 56,166 L 11,166 Z"/>
+    <rect class="mark" x="30" y="27" width="130" height="112"/>
+    <text class="lbl" x="70" y="85">BACK PANEL</text>
+    <text class="dim" x="86" y="6">168 mm</text>
+    <text class="dim" x="181" y="90" transform="rotate(-90 183 90)">158 mm</text>
+    <text class="dim" x="60" y="146">boss notches 18 &times; 17 mm</text>
+    <text class="dim" x="66" y="35">window region (dashed)</text>
+  </svg>
+
+  <svg width="190mm" height="20mm" viewBox="0 0 190 20">
+    <line class="cut" x1="45" y1="10" x2="145" y2="10"/>
+    <line class="cut" x1="45" y1="6" x2="45" y2="14"/>
+    <line class="cut" x1="145" y1="6" x2="145" y2="14"/>
+    <text class="dim" x="82" y="5">100 mm check</text>
+  </svg>
+
+  <p class="note" style="padding-top:2mm">
+  <b>Assembly:</b> 1) Fold each wall's flange outward and the Wall A glue flaps inward along the
+  dashed lines. 2) Stand the four walls base-down in a rectangle (A = top/bottom, B = sides), leaning
+  10&deg; inward; glue the A flaps to the inside faces of the B edges (clothespins while drying;
+  tape over the outside corners as reinforcement if you like). 3) Set the hood over the white card, flanges lying flat on the card
+  edges. 4) Put the back panel against the rear of the frame, notches over the rail bosses.
+  5) Clamp everything with the binder clips: hood flange + card + frame + back panel in one stack.</p>
+</div>
+
+</body>
+</html>
